@@ -11,7 +11,9 @@ I design and build digital products and web-based solutions focused on practical
 | Project | Description | Links |
 |---|---|---|
 | **Bazar do Bié** | Marketplace connecting local buyers and sellers in Bié, Angola. | [Live platform](https://bazardo-bieang.lovable.app/) · [Repository](https://github.com/fernandolussath-cmyk/pixel-perfect-replica) |
-| **Carametade Angola** | Relationship platform concept designed for the Angolan market. | [Repository](https://github.com/fernandolussath-cmyk/carametade-angola) |
+| **Carametade Angola** | Relationship-platform concept designed for the Angolan market. | [Repository](https://github.com/fernandolussath-cmyk/carametade-angola) |
+| **R Club Reencontro** | Restaurant digital experience concept featuring menu, order and reservation workflows. | [Live preview](https://restaurante-rclab-reservas-online.lovable.app/) · [Repository](https://github.com/fernandolussath-cmyk/restaurante-rclab-reservas-online) |
+| **SULEIMAN Restaurant** | Responsive restaurant website with menu presentation and WhatsApp-based reservation handoff. | [Repository](https://github.com/fernandolussath-cmyk/hello-hub) |
 
 ## Areas of interest
 
