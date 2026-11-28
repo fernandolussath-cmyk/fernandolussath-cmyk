@@ -1,55 +1,43 @@
 # Fernando Lusati
 
-### Software Developer | Digital Products & Technology Solutions
+**Software Developer · Digital Product Builder · Technology & Innovation**
 
-I build digital products and practical technology solutions focused on real-world problems.
+Angola 🇦🇴
 
-Based in Angola, I am interested in software development, digital innovation, entrepreneurship and building technology-driven projects with practical impact.
+I design and build digital products and web-based solutions focused on practical problems, local markets and real-world usability. My work combines product thinking, software development, experimentation and entrepreneurship.
 
----
+## Featured projects
 
-## About
+| Project | Description | |
+|---|---|---|
+| **Bazar do Bié** | Marketplace connecting local buyers and sellers in Bié, Angola. | [Platform](https://bazardo-bieang.lovable.app/) · [Repository](https://github.com/fernandolussath-cmyk/pixel-perfect-replica) |
+| **Carametade Angola** | Dating platform concept designed for the Angolan market. | [Repository](https://github.com/fernandolussath-cmyk/carametade-angola) |
+| **R Club Reencontro** | Restaurant digital experience, with online menu, ordering and reservation flows. | [Repository](https://github.com/fernandolussath-cmyk/restaurante-rclab-reservas-online) |
+| **SULEIMAN Restaurant** | Restaurant website and digital customer experience. | [Repository](https://github.com/fernandolussath-cmyk/hello-hub) |
 
-- Building web-based products and digital solutions.
-- Exploring software engineering, product design and technology entrepreneurship.
-- Learning continuously through practical projects and experimentation.
+## Areas of interest
 
-## Featured Projects
+- Web application development
+- Product design and development
+- Software engineering
+- Digital marketplaces and platforms
+- Technology entrepreneurship
+- AI-assisted development and innovation
 
-### Bazar do Bié
-A digital marketplace connecting buyers and sellers and helping people discover products and services.
+## Technologies
 
-- [Explore the platform](https://bazardo-bieang.lovable.app/)
+**Languages & web:** JavaScript · TypeScript · HTML · CSS  
+**Frameworks & UI:** React · Tailwind CSS  
+**Backend & data:** Supabase · PostgreSQL  
+**Tools:** Git · GitHub
 
-### Carametade Angola
-A dating-platform concept and web project focused on adults in Angola.
-
-- [Repository](https://github.com/fernandolussath-cmyk/carametade-angola)
-
-### R Club Reencontro
-A digital restaurant experience project.
-
-- [Repository](https://github.com/fernandolussath-cmyk/restaurante-rclab-reservas-online)
-
-### SULEIMAN Restaurant Website
-A responsive restaurant website concept featuring menu presentation and a reservation contact workflow.
-
-- [Repository](https://github.com/fernandolussath-cmyk/hello-hub)
-
-## Technologies & Tools
-
-- JavaScript / TypeScript
-- React
-- Tailwind CSS
-- Git & GitHub
-- Supabase
-- Web development
+> Technology stack listed reflects tools I work with and explore; individual repositories document project-specific implementation.
 
 ## Connect
 
-- [GitHub](https://github.com/fernandolussath-cmyk)
 - [LinkedIn](https://www.linkedin.com/in/am%C3%A2ndio-lussati-5346a739a/)
+- [GitHub](https://github.com/fernandolussath-cmyk)
 
 ---
 
-*Building, learning and improving through technology.*
+*Building practical technology, one project at a time.*
